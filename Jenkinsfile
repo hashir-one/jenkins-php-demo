@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        EC2_HOST = '13.126.184.65	'
+        EC2_HOST = '13.126.184.65'
         EC2_USER = 'ec2-user'
     }
 

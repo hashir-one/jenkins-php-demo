@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+.<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -32,7 +32,7 @@
 </head>
 <body>
     <div class="card">
-        <div class="badge">VERSION 1.0 — INITIAL RELEASE</div>
+        <div class="badge">VERSION 1.1 — INITIAL RELEASE</div>
         <h1>Jenkins CI/CD PHP App</h1>
         <p>Deployed automatically from GitHub to AWS EC2 using Jenkins.</p>
         <div class="grid">
